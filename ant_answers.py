@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-cron: 20 0 * * *
+cron: 20 20 * * *
 new Env('支付宝每日答题（庄园/新村/海洋）');
 """
 
